@@ -1,0 +1,120 @@
+{
+ "conditions": {
+  "worst_ratio": 1.9558906300765395,
+  "worst_cond": "drift_med"
+ },
+ "budget": {
+  "servo": {
+   "n": 15,
+   "median_cost": 1.5882136279926335,
+   "max_cost": 1.993891484010061,
+   "tol_pct": 1.0,
+   "anomalies": 2,
+   "glob_wins": 4,
+   "anomalies_any": 4,
+   "worse_than_untuned": 1,
+   "which_small": [
+    [
+     "noise_low",
+     6.29
+    ],
+    [
+     "regime_hard",
+     31.73
+    ]
+   ],
+   "which_any": [
+    [
+     "noise_low",
+     10.46
+    ],
+    [
+     "regime_hard",
+     55.76
+    ],
+    [
+     "regime_mixed",
+     13.35
+    ],
+    [
+     "regime_noise",
+     2.26
+    ]
+   ],
+   "raw_anomalies": 7,
+   "raw_glob_wins": 5,
+   "raw_anomalies_any": 8
+  },
+  "twomass": {
+   "n": 15,
+   "median_cost": 3.436416184971099,
+   "max_cost": 6.022250970245795,
+   "tol_pct": 1.0,
+   "anomalies": 0,
+   "glob_wins": 0,
+   "anomalies_any": 0,
+   "worse_than_untuned": 0,
+   "which_small": [],
+   "which_any": [],
+   "raw_anomalies": 1,
+   "raw_glob_wins": 0,
+   "raw_anomalies_any": 1
+  }
+ },
+ "seeds": {
+  "servo": {
+   "median": 32,
+   "smallest": 2,
+   "worst": 32,
+   "over8": 4,
+   "n": 5,
+   "risk_max": 39.5,
+   "risk_min": 0.0,
+   "risk_nonzero": 20.5,
+   "tail_worst": -18.1
+  },
+  "twomass": {
+   "median": 2,
+   "smallest": 2,
+   "worst": 4,
+   "over8": 0,
+   "n": 5,
+   "risk_max": 7.6,
+   "risk_min": 0.0,
+   "risk_nonzero": 7.2,
+   "tail_worst": -4.7
+  },
+  "factor_median": 16.0,
+  "factor_worst": 8.0
+ },
+ "rl": {
+  "n": 12,
+  "wins": [
+   9,
+   5,
+   2,
+   1
+  ],
+  "medians": [
+   0.67,
+   1.03,
+   1.49,
+   1.53
+  ],
+  "cells_at_10": 5,
+  "cells_at_5": 7,
+  "sig_vs_best": 10,
+  "not_sig": [
+   [
+    "servo/ppo/severe",
+    0.051
+   ],
+   [
+    "twomass/sac/regime_hard",
+    0.071
+   ]
+  ],
+  "stale_stats": []
+ },
+ "sac": {}
+}

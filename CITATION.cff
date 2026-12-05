@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the archived deposit."
+title: "Baseline tuning budget determines the reported advantage of learned control under corrupted feedback: code and cached per-configuration, per-seed score data"
+authors:
+  - family-names: Ahmed
+    given-names: Rifat
+    orcid: "https://orcid.org/0009-0000-2430-7400"
+  - family-names: Rahman
+    given-names: Kazi Naimur
+year: 2026
+doi: 10.5281/zenodo.24740635
+license: MIT
+repository-code: "https://github.com/rifat562-gif/baseline-tuning-budget"

@@ -1,0 +1,1622 @@
+{
+ "clean": {
+  "default": {
+   "mean": 0.4285,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG",
+    "qw": 0.0001,
+    "rv": 0.0001,
+    "smith": 0
+   }
+  },
+  "global": {
+   "mean": 0.2782,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 1e-06,
+    "rv": 0.0001,
+    "smith": 5
+   }
+  },
+  "1": {
+   "mean": 0.8588,
+   "sd": 0.8016,
+   "draws": 5,
+   "per_draw": [
+    0.4914,
+    0.3011,
+    0.7455,
+    2.2646,
+    0.4914
+   ],
+   "config": {
+    "ctrl": "LQG bias-aug",
+    "qw": 0.001,
+    "rv": 1.0,
+    "smith": 5
+   }
+  },
+  "8": {
+   "mean": 0.2719,
+   "sd": 0.0006,
+   "draws": 5,
+   "per_draw": [
+    0.2715,
+    0.2726,
+    0.2715,
+    0.2715,
+    0.2726
+   ],
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 0.01,
+    "rv": 0.0001,
+    "smith": 5
+   }
+  },
+  "32": {
+   "mean": 0.2715,
+   "sd": 0.0,
+   "draws": 5,
+   "per_draw": [
+    0.2715,
+    0.2715,
+    0.2715,
+    0.2715,
+    0.2715
+   ],
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 1e-06,
+    "rv": 1e-06,
+    "smith": 5
+   }
+  },
+  "112": {
+   "mean": 0.2715,
+   "sd": 0.0,
+   "draws": 5,
+   "per_draw": [
+    0.2715,
+    0.2715,
+    0.2715,
+    0.2715,
+    0.2715
+   ],
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 0.1,
+    "rv": 0.1,
+    "smith": 5
+   }
+  },
+  "448": {
+   "mean": 0.2715,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 1e-06,
+    "rv": 1e-06,
+    "smith": 5
+   },
+   "exhaustive": true
+  }
+ },
+ "loss_low": {
+  "default": {
+   "mean": 0.4291,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG",
+    "qw": 0.0001,
+    "rv": 0.0001,
+    "smith": 0
+   }
+  },
+  "global": {
+   "mean": 0.2783,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 1e-06,
+    "rv": 0.0001,
+    "smith": 5
+   }
+  },
+  "1": {
+   "mean": 0.541,
+   "sd": 0.3442,
+   "draws": 5,
+   "per_draw": [
+    1.1475,
+    0.439,
+    0.2875,
+    0.4156,
+    0.4156
+   ],
+   "config": {
+    "ctrl": "LQG gated",
+    "qw": 0.001,
+    "rv": 0.5,
+    "smith": 5
+   }
+  },
+  "8": {
+   "mean": 0.2832,
+   "sd": 0.0133,
+   "draws": 5,
+   "per_draw": [
+    0.2715,
+    0.3035,
+    0.2818,
+    0.2715,
+    0.2875
+   ],
+   "config": {
+    "ctrl": "LQG bias-aug",
+    "qw": 1.0,
+    "rv": 0.001,
+    "smith": 5
+   }
+  },
+  "32": {
+   "mean": 0.2715,
+   "sd": 0.0,
+   "draws": 5,
+   "per_draw": [
+    0.2715,
+    0.2715,
+    0.2715,
+    0.2715,
+    0.2715
+   ],
+   "config": {
+    "ctrl": "LQG gated",
+    "qw": 0.1,
+    "rv": 0.01,
+    "smith": 5
+   }
+  },
+  "112": {
+   "mean": 0.2715,
+   "sd": 0.0,
+   "draws": 5,
+   "per_draw": [
+    0.2715,
+    0.2715,
+    0.2715,
+    0.2715,
+    0.2715
+   ],
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 0.001,
+    "rv": 0.0001,
+    "smith": 5
+   }
+  },
+  "448": {
+   "mean": 0.2715,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 1e-05,
+    "rv": 1e-06,
+    "smith": 5
+   },
+   "exhaustive": true
+  }
+ },
+ "loss_med": {
+  "default": {
+   "mean": 0.4283,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG",
+    "qw": 0.0001,
+    "rv": 0.0001,
+    "smith": 0
+   }
+  },
+  "global": {
+   "mean": 0.2794,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 1e-06,
+    "rv": 0.0001,
+    "smith": 5
+   }
+  },
+  "1": {
+   "mean": 1.1821,
+   "sd": 1.727,
+   "draws": 5,
+   "per_draw": [
+    0.5238,
+    0.4185,
+    4.2672,
+    0.2718,
+    0.4291
+   ],
+   "config": {
+    "ctrl": "LQG bias-aug",
+    "qw": 0.01,
+    "rv": 1e-06,
+    "smith": 5
+   }
+  },
+  "8": {
+   "mean": 0.3304,
+   "sd": 0.0803,
+   "draws": 5,
+   "per_draw": [
+    0.2717,
+    0.4185,
+    0.4181,
+    0.2718,
+    0.2717
+   ],
+   "config": {
+    "ctrl": "LQG gated",
+    "qw": 1.0,
+    "rv": 1e-06,
+    "smith": 5
+   }
+  },
+  "32": {
+   "mean": 0.2718,
+   "sd": 0.0001,
+   "draws": 5,
+   "per_draw": [
+    0.2718,
+    0.2717,
+    0.2718,
+    0.2717,
+    0.2718
+   ],
+   "config": {
+    "ctrl": "LQG gated",
+    "qw": 0.1,
+    "rv": 0.0001,
+    "smith": 5
+   }
+  },
+  "112": {
+   "mean": 0.2718,
+   "sd": 0.0,
+   "draws": 5,
+   "per_draw": [
+    0.2718,
+    0.2718,
+    0.2718,
+    0.2718,
+    0.2718
+   ],
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 0.001,
+    "rv": 0.001,
+    "smith": 5
+   }
+  },
+  "448": {
+   "mean": 0.2718,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 1e-06,
+    "rv": 1e-06,
+    "smith": 5
+   },
+   "exhaustive": true
+  }
+ },
+ "loss_high": {
+  "default": {
+   "mean": 0.4399,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG",
+    "qw": 0.0001,
+    "rv": 0.0001,
+    "smith": 0
+   }
+  },
+  "global": {
+   "mean": 0.282,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 1e-06,
+    "rv": 0.0001,
+    "smith": 5
+   }
+  },
+  "1": {
+   "mean": 0.7149,
+   "sd": 0.598,
+   "draws": 5,
+   "per_draw": [
+    0.4659,
+    0.8745,
+    0.2721,
+    1.6898,
+    0.272
+   ],
+   "config": {
+    "ctrl": "LQG gated",
+    "qw": 0.001,
+    "rv": 0.0001,
+    "smith": 5
+   }
+  },
+  "8": {
+   "mean": 0.2732,
+   "sd": 0.0025,
+   "draws": 5,
+   "per_draw": [
+    0.272,
+    0.2721,
+    0.2777,
+    0.2721,
+    0.2721
+   ],
+   "config": {
+    "ctrl": "LQG bias-aug",
+    "qw": 0.1,
+    "rv": 0.001,
+    "smith": 5
+   }
+  },
+  "32": {
+   "mean": 0.2721,
+   "sd": 0.0,
+   "draws": 5,
+   "per_draw": [
+    0.2721,
+    0.2721,
+    0.2721,
+    0.2721,
+    0.2721
+   ],
+   "config": {
+    "ctrl": "LQG gated",
+    "qw": 0.1,
+    "rv": 1e-06,
+    "smith": 5
+   }
+  },
+  "112": {
+   "mean": 0.2721,
+   "sd": 0.0,
+   "draws": 5,
+   "per_draw": [
+    0.2721,
+    0.2721,
+    0.2721,
+    0.2721,
+    0.2721
+   ],
+   "config": {
+    "ctrl": "LQG bias-aug",
+    "qw": 1.0,
+    "rv": 0.01,
+    "smith": 5
+   }
+  },
+  "448": {
+   "mean": 0.2721,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG bias-aug",
+    "qw": 1.0,
+    "rv": 0.01,
+    "smith": 5
+   },
+   "exhaustive": true
+  }
+ },
+ "drift_low": {
+  "default": {
+   "mean": 0.4863,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG",
+    "qw": 0.0001,
+    "rv": 0.0001,
+    "smith": 0
+   }
+  },
+  "global": {
+   "mean": 0.2945,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 1e-06,
+    "rv": 0.0001,
+    "smith": 5
+   }
+  },
+  "1": {
+   "mean": 0.5584,
+   "sd": 0.194,
+   "draws": 5,
+   "per_draw": [
+    0.3347,
+    0.6962,
+    0.8159,
+    0.4897,
+    0.4557
+   ],
+   "config": {
+    "ctrl": "LQG bias-aug",
+    "qw": 0.0001,
+    "rv": 0.1,
+    "smith": 5
+   }
+  },
+  "8": {
+   "mean": 0.3138,
+   "sd": 0.0173,
+   "draws": 5,
+   "per_draw": [
+    0.3345,
+    0.329,
+    0.3019,
+    0.2945,
+    0.3092
+   ],
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 0.01,
+    "rv": 1.0,
+    "smith": 5
+   }
+  },
+  "32": {
+   "mean": 0.3142,
+   "sd": 0.0354,
+   "draws": 5,
+   "per_draw": [
+    0.3755,
+    0.2948,
+    0.3144,
+    0.2932,
+    0.2932
+   ],
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 0.01,
+    "rv": 0.5,
+    "smith": 5
+   }
+  },
+  "112": {
+   "mean": 0.3082,
+   "sd": 0.0188,
+   "draws": 5,
+   "per_draw": [
+    0.2945,
+    0.2945,
+    0.3289,
+    0.2945,
+    0.3289
+   ],
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 0.0001,
+    "rv": 0.01,
+    "smith": 5
+   }
+  },
+  "448": {
+   "mean": 0.3289,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG gated",
+    "qw": 0.01,
+    "rv": 0.5,
+    "smith": 5
+   },
+   "exhaustive": true
+  }
+ },
+ "drift_med": {
+  "default": {
+   "mean": 0.5408,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG",
+    "qw": 0.0001,
+    "rv": 0.0001,
+    "smith": 0
+   }
+  },
+  "global": {
+   "mean": 0.3844,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 1e-06,
+    "rv": 0.0001,
+    "smith": 5
+   }
+  },
+  "1": {
+   "mean": 1.1457,
+   "sd": 0.7807,
+   "draws": 5,
+   "per_draw": [
+    0.4694,
+    0.6224,
+    2.4307,
+    0.9417,
+    1.2641
+   ],
+   "config": {
+    "ctrl": "LQG",
+    "qw": 1e-05,
+    "rv": 0.0001,
+    "smith": 0
+   }
+  },
+  "8": {
+   "mean": 0.4471,
+   "sd": 0.073,
+   "draws": 5,
+   "per_draw": [
+    0.3806,
+    0.4694,
+    0.5556,
+    0.4504,
+    0.3793
+   ],
+   "config": {
+    "ctrl": "LQG gated",
+    "qw": 0.001,
+    "rv": 0.1,
+    "smith": 5
+   }
+  },
+  "32": {
+   "mean": 0.3848,
+   "sd": 0.0064,
+   "draws": 5,
+   "per_draw": [
+    0.3825,
+    0.3806,
+    0.3844,
+    0.3958,
+    0.3806
+   ],
+   "config": {
+    "ctrl": "LQG bias-aug",
+    "qw": 0.001,
+    "rv": 0.1,
+    "smith": 5
+   }
+  },
+  "112": {
+   "mean": 0.3844,
+   "sd": 0.0001,
+   "draws": 5,
+   "per_draw": [
+    0.3844,
+    0.3844,
+    0.3844,
+    0.3844,
+    0.3842
+   ],
+   "config": {
+    "ctrl": "LQG bias-aug",
+    "qw": 0.01,
+    "rv": 1.0,
+    "smith": 5
+   }
+  },
+  "448": {
+   "mean": 0.3806,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG bias-aug",
+    "qw": 0.001,
+    "rv": 0.1,
+    "smith": 5
+   },
+   "exhaustive": true
+  }
+ },
+ "drift_high": {
+  "default": {
+   "mean": 0.9407,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG",
+    "qw": 0.0001,
+    "rv": 0.0001,
+    "smith": 0
+   }
+  },
+  "global": {
+   "mean": 0.5799,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 1e-06,
+    "rv": 0.0001,
+    "smith": 5
+   }
+  },
+  "1": {
+   "mean": 1.2604,
+   "sd": 0.8108,
+   "draws": 5,
+   "per_draw": [
+    0.9366,
+    0.583,
+    0.9407,
+    2.6595,
+    1.1824
+   ],
+   "config": {
+    "ctrl": "LQG bias-aug",
+    "qw": 1e-05,
+    "rv": 0.0001,
+    "smith": 5
+   }
+  },
+  "8": {
+   "mean": 0.6475,
+   "sd": 0.1397,
+   "draws": 5,
+   "per_draw": [
+    0.8936,
+    0.5764,
+    0.6262,
+    0.5614,
+    0.5799
+   ],
+   "config": {
+    "ctrl": "LQG bias-aug",
+    "qw": 0.01,
+    "rv": 5.0,
+    "smith": 5
+   }
+  },
+  "32": {
+   "mean": 0.5585,
+   "sd": 0.042,
+   "draws": 5,
+   "per_draw": [
+    0.5726,
+    0.5286,
+    0.6262,
+    0.5366,
+    0.5286
+   ],
+   "config": {
+    "ctrl": "LQG bias-aug",
+    "qw": 1e-06,
+    "rv": 5.0,
+    "smith": 5
+   }
+  },
+  "112": {
+   "mean": 0.5516,
+   "sd": 0.022,
+   "draws": 5,
+   "per_draw": [
+    0.5286,
+    0.5563,
+    0.5286,
+    0.5723,
+    0.5723
+   ],
+   "config": {
+    "ctrl": "LQG bias-aug",
+    "qw": 1e-06,
+    "rv": 5.0,
+    "smith": 5
+   }
+  },
+  "448": {
+   "mean": 0.5286,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG bias-aug",
+    "qw": 1e-06,
+    "rv": 5.0,
+    "smith": 5
+   },
+   "exhaustive": true
+  }
+ },
+ "delay_low": {
+  "default": {
+   "mean": 0.4653,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG",
+    "qw": 0.0001,
+    "rv": 0.0001,
+    "smith": 0
+   }
+  },
+  "global": {
+   "mean": 0.2829,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 1e-06,
+    "rv": 0.0001,
+    "smith": 5
+   }
+  },
+  "1": {
+   "mean": 0.641,
+   "sd": 0.3095,
+   "draws": 5,
+   "per_draw": [
+    0.4997,
+    1.1523,
+    0.3482,
+    0.5218,
+    0.683
+   ],
+   "config": {
+    "ctrl": "LQG bias-aug",
+    "qw": 1e-06,
+    "rv": 0.01,
+    "smith": 5
+   }
+  },
+  "8": {
+   "mean": 0.2776,
+   "sd": 0.001,
+   "draws": 5,
+   "per_draw": [
+    0.2792,
+    0.2773,
+    0.2765,
+    0.277,
+    0.2779
+   ],
+   "config": {
+    "ctrl": "LQG bias-aug",
+    "qw": 0.001,
+    "rv": 0.001,
+    "smith": 5
+   }
+  },
+  "32": {
+   "mean": 0.2774,
+   "sd": 0.0003,
+   "draws": 5,
+   "per_draw": [
+    0.2773,
+    0.2772,
+    0.2779,
+    0.2773,
+    0.2773
+   ],
+   "config": {
+    "ctrl": "LQG bias-aug",
+    "qw": 0.01,
+    "rv": 1e-06,
+    "smith": 5
+   }
+  },
+  "112": {
+   "mean": 0.2786,
+   "sd": 0.0003,
+   "draws": 5,
+   "per_draw": [
+    0.2792,
+    0.2785,
+    0.2785,
+    0.2785,
+    0.2785
+   ],
+   "config": {
+    "ctrl": "LQG gated",
+    "qw": 0.1,
+    "rv": 0.5,
+    "smith": 5
+   }
+  },
+  "448": {
+   "mean": 0.2785,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG gated",
+    "qw": 0.1,
+    "rv": 0.5,
+    "smith": 5
+   },
+   "exhaustive": true
+  }
+ },
+ "delay_med": {
+  "default": {
+   "mean": 0.5386,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG",
+    "qw": 0.0001,
+    "rv": 0.0001,
+    "smith": 0
+   }
+  },
+  "global": {
+   "mean": 0.2978,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 1e-06,
+    "rv": 0.0001,
+    "smith": 5
+   }
+  },
+  "1": {
+   "mean": 0.8136,
+   "sd": 0.6974,
+   "draws": 5,
+   "per_draw": [
+    0.5579,
+    0.29,
+    0.5386,
+    0.6429,
+    2.0388
+   ],
+   "config": {
+    "ctrl": "LQG bias-aug",
+    "qw": 0.1,
+    "rv": 0.5,
+    "smith": 5
+   }
+  },
+  "8": {
+   "mean": 0.3039,
+   "sd": 0.0186,
+   "draws": 5,
+   "per_draw": [
+    0.3137,
+    0.2911,
+    0.3321,
+    0.2928,
+    0.2895
+   ],
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 0.1,
+    "rv": 0.001,
+    "smith": 5
+   }
+  },
+  "32": {
+   "mean": 0.2908,
+   "sd": 0.0019,
+   "draws": 5,
+   "per_draw": [
+    0.2894,
+    0.2892,
+    0.2928,
+    0.29,
+    0.2929
+   ],
+   "config": {
+    "ctrl": "LQG bias-aug",
+    "qw": 1.0,
+    "rv": 1e-06,
+    "smith": 5
+   }
+  },
+  "112": {
+   "mean": 0.2918,
+   "sd": 0.0011,
+   "draws": 5,
+   "per_draw": [
+    0.2917,
+    0.2903,
+    0.2928,
+    0.2928,
+    0.2915
+   ],
+   "config": {
+    "ctrl": "LQG bias-aug",
+    "qw": 0.001,
+    "rv": 1e-06,
+    "smith": 5
+   }
+  },
+  "448": {
+   "mean": 0.2915,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG bias-aug",
+    "qw": 0.001,
+    "rv": 0.0001,
+    "smith": 5
+   },
+   "exhaustive": true
+  }
+ },
+ "delay_high": {
+  "default": {
+   "mean": 0.5549,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG",
+    "qw": 0.0001,
+    "rv": 0.0001,
+    "smith": 0
+   }
+  },
+  "global": {
+   "mean": 0.3063,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 1e-06,
+    "rv": 0.0001,
+    "smith": 5
+   }
+  },
+  "1": {
+   "mean": 0.8505,
+   "sd": 0.9911,
+   "draws": 5,
+   "per_draw": [
+    0.5591,
+    2.6074,
+    0.5283,
+    0.2784,
+    0.2794
+   ],
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 0.001,
+    "rv": 1e-06,
+    "smith": 5
+   }
+  },
+  "8": {
+   "mean": 0.2784,
+   "sd": 0.0001,
+   "draws": 5,
+   "per_draw": [
+    0.2783,
+    0.2784,
+    0.2784,
+    0.2783,
+    0.2784
+   ],
+   "config": {
+    "ctrl": "LQG bias-aug",
+    "qw": 0.1,
+    "rv": 0.001,
+    "smith": 5
+   }
+  },
+  "32": {
+   "mean": 0.2784,
+   "sd": 0.0001,
+   "draws": 5,
+   "per_draw": [
+    0.2784,
+    0.2784,
+    0.2783,
+    0.2784,
+    0.2784
+   ],
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 0.0001,
+    "rv": 1e-06,
+    "smith": 5
+   }
+  },
+  "112": {
+   "mean": 0.2783,
+   "sd": 0.0,
+   "draws": 5,
+   "per_draw": [
+    0.2783,
+    0.2783,
+    0.2783,
+    0.2783,
+    0.2783
+   ],
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 0.0001,
+    "rv": 1e-06,
+    "smith": 5
+   }
+  },
+  "448": {
+   "mean": 0.2783,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 0.0001,
+    "rv": 1e-06,
+    "smith": 5
+   },
+   "exhaustive": true
+  }
+ },
+ "severe": {
+  "default": {
+   "mean": 0.6037,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG",
+    "qw": 0.0001,
+    "rv": 0.0001,
+    "smith": 0
+   }
+  },
+  "global": {
+   "mean": 0.4233,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 1e-06,
+    "rv": 0.0001,
+    "smith": 5
+   }
+  },
+  "1": {
+   "mean": 0.6896,
+   "sd": 0.0765,
+   "draws": 5,
+   "per_draw": [
+    0.6729,
+    0.8147,
+    0.6781,
+    0.6778,
+    0.6046
+   ],
+   "config": {
+    "ctrl": "LQG bias-aug",
+    "qw": 0.001,
+    "rv": 0.001,
+    "smith": 5
+   }
+  },
+  "8": {
+   "mean": 0.548,
+   "sd": 0.1013,
+   "draws": 5,
+   "per_draw": [
+    0.533,
+    0.5323,
+    0.5323,
+    0.4311,
+    0.7113
+   ],
+   "config": {
+    "ctrl": "LQG bias-aug",
+    "qw": 1e-05,
+    "rv": 0.001,
+    "smith": 5
+   }
+  },
+  "32": {
+   "mean": 0.4399,
+   "sd": 0.0216,
+   "draws": 5,
+   "per_draw": [
+    0.4233,
+    0.4152,
+    0.4619,
+    0.4619,
+    0.4372
+   ],
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 0.01,
+    "rv": 0.5,
+    "smith": 5
+   }
+  },
+  "112": {
+   "mean": 0.4239,
+   "sd": 0.0008,
+   "draws": 5,
+   "per_draw": [
+    0.4249,
+    0.4233,
+    0.4249,
+    0.4233,
+    0.4233
+   ],
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 1e-05,
+    "rv": 0.001,
+    "smith": 5
+   }
+  },
+  "448": {
+   "mean": 0.4249,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG bias-aug",
+    "qw": 0.001,
+    "rv": 0.1,
+    "smith": 5
+   },
+   "exhaustive": true
+  }
+ },
+ "regime_drift": {
+  "default": {
+   "mean": 0.8151,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG",
+    "qw": 0.0001,
+    "rv": 0.0001,
+    "smith": 0
+   }
+  },
+  "global": {
+   "mean": 0.4031,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 1e-06,
+    "rv": 0.0001,
+    "smith": 5
+   }
+  },
+  "1": {
+   "mean": 1.1586,
+   "sd": 0.6259,
+   "draws": 5,
+   "per_draw": [
+    2.0852,
+    1.1141,
+    0.4411,
+    0.7777,
+    1.3747
+   ],
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 0.001,
+    "rv": 0.5,
+    "smith": 5
+   }
+  },
+  "8": {
+   "mean": 0.4771,
+   "sd": 0.071,
+   "draws": 5,
+   "per_draw": [
+    0.4031,
+    0.4726,
+    0.4411,
+    0.4759,
+    0.5927
+   ],
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 1e-05,
+    "rv": 0.001,
+    "smith": 5
+   }
+  },
+  "32": {
+   "mean": 0.4345,
+   "sd": 0.0449,
+   "draws": 5,
+   "per_draw": [
+    0.5105,
+    0.4049,
+    0.4044,
+    0.4124,
+    0.4402
+   ],
+   "config": {
+    "ctrl": "LQG bias-aug",
+    "qw": 0.1,
+    "rv": 5.0,
+    "smith": 5
+   }
+  },
+  "112": {
+   "mean": 0.4091,
+   "sd": 0.0046,
+   "draws": 5,
+   "per_draw": [
+    0.4049,
+    0.4124,
+    0.4124,
+    0.4031,
+    0.4124
+   ],
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 0.001,
+    "rv": 0.1,
+    "smith": 5
+   }
+  },
+  "448": {
+   "mean": 0.4124,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG bias-aug",
+    "qw": 0.0001,
+    "rv": 0.01,
+    "smith": 5
+   },
+   "exhaustive": true
+  }
+ },
+ "regime_loss": {
+  "default": {
+   "mean": 0.4312,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG",
+    "qw": 0.0001,
+    "rv": 0.0001,
+    "smith": 0
+   }
+  },
+  "global": {
+   "mean": 0.2796,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 1e-06,
+    "rv": 0.0001,
+    "smith": 5
+   }
+  },
+  "1": {
+   "mean": 0.574,
+   "sd": 0.1796,
+   "draws": 5,
+   "per_draw": [
+    0.5892,
+    0.5892,
+    0.7101,
+    0.7101,
+    0.2714
+   ],
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 0.1,
+    "rv": 0.0001,
+    "smith": 5
+   }
+  },
+  "8": {
+   "mean": 0.2714,
+   "sd": 0.0,
+   "draws": 5,
+   "per_draw": [
+    0.2714,
+    0.2715,
+    0.2714,
+    0.2714,
+    0.2715
+   ],
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 1.0,
+    "rv": 1e-06,
+    "smith": 5
+   }
+  },
+  "32": {
+   "mean": 0.2715,
+   "sd": 0.0,
+   "draws": 5,
+   "per_draw": [
+    0.2714,
+    0.2715,
+    0.2715,
+    0.2715,
+    0.2715
+   ],
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 1.0,
+    "rv": 0.01,
+    "smith": 5
+   }
+  },
+  "112": {
+   "mean": 0.2715,
+   "sd": 0.0,
+   "draws": 5,
+   "per_draw": [
+    0.2715,
+    0.2715,
+    0.2715,
+    0.2715,
+    0.2715
+   ],
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 0.01,
+    "rv": 0.001,
+    "smith": 5
+   }
+  },
+  "448": {
+   "mean": 0.2715,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG bias-aug",
+    "qw": 1.0,
+    "rv": 0.1,
+    "smith": 5
+   },
+   "exhaustive": true
+  }
+ },
+ "regime_mixed": {
+  "default": {
+   "mean": 0.7518,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG",
+    "qw": 0.0001,
+    "rv": 0.0001,
+    "smith": 0
+   }
+  },
+  "global": {
+   "mean": 0.3415,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 1e-06,
+    "rv": 0.0001,
+    "smith": 5
+   }
+  },
+  "1": {
+   "mean": 0.7993,
+   "sd": 0.1974,
+   "draws": 5,
+   "per_draw": [
+    0.6244,
+    0.6932,
+    1.041,
+    0.9845,
+    0.6534
+   ],
+   "config": {
+    "ctrl": "LQG gated",
+    "qw": 0.1,
+    "rv": 5.0,
+    "smith": 5
+   }
+  },
+  "8": {
+   "mean": 0.4344,
+   "sd": 0.1243,
+   "draws": 5,
+   "per_draw": [
+    0.3456,
+    0.3784,
+    0.3975,
+    0.3969,
+    0.6534
+   ],
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 0.1,
+    "rv": 5.0,
+    "smith": 5
+   }
+  },
+  "32": {
+   "mean": 0.3967,
+   "sd": 0.0032,
+   "draws": 5,
+   "per_draw": [
+    0.3909,
+    0.3981,
+    0.3981,
+    0.3981,
+    0.3981
+   ],
+   "config": {
+    "ctrl": "LQG bias-aug",
+    "qw": 1e-05,
+    "rv": 0.0001,
+    "smith": 5
+   }
+  },
+  "112": {
+   "mean": 0.3964,
+   "sd": 0.0024,
+   "draws": 5,
+   "per_draw": [
+    0.3981,
+    0.3981,
+    0.3941,
+    0.3933,
+    0.3981
+   ],
+   "config": {
+    "ctrl": "LQG bias-aug",
+    "qw": 0.01,
+    "rv": 0.1,
+    "smith": 5
+   }
+  },
+  "448": {
+   "mean": 0.3941,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG bias-aug",
+    "qw": 0.1,
+    "rv": 1.0,
+    "smith": 5
+   },
+   "exhaustive": true
+  }
+ },
+ "regime_hard": {
+  "default": {
+   "mean": 0.7489,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG",
+    "qw": 0.0001,
+    "rv": 0.0001,
+    "smith": 0
+   }
+  },
+  "global": {
+   "mean": 0.3996,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG+Smith",
+    "qw": 1e-06,
+    "rv": 0.0001,
+    "smith": 5
+   }
+  },
+  "1": {
+   "mean": 1.1257,
+   "sd": 0.9873,
+   "draws": 5,
+   "per_draw": [
+    2.8793,
+    0.5016,
+    0.7489,
+    0.8143,
+    0.6842
+   ],
+   "config": {
+    "ctrl": "LQG gated",
+    "qw": 0.0001,
+    "rv": 0.1,
+    "smith": 5
+   }
+  },
+  "8": {
+   "mean": 0.6166,
+   "sd": 0.453,
+   "draws": 5,
+   "per_draw": [
+    0.4768,
+    0.3996,
+    0.3934,
+    0.3887,
+    1.4244
+   ],
+   "config": {
+    "ctrl": "LQG bias-aug",
+    "qw": 1e-05,
+    "rv": 0.001,
+    "smith": 5
+   }
+  },
+  "32": {
+   "mean": 0.7014,
+   "sd": 0.2764,
+   "draws": 5,
+   "per_draw": [
+    0.9032,
+    0.3887,
+    0.4089,
+    0.9032,
+    0.9032
+   ],
+   "config": {
+    "ctrl": "LQG bias-aug",
+    "qw": 1e-05,
+    "rv": 0.001,
+    "smith": 5
+   }
+  },
+  "112": {
+   "mean": 0.8092,
+   "sd": 0.2104,
+   "draws": 5,
+   "per_draw": [
+    0.9032,
+    0.9032,
+    0.4329,
+    0.9032,
+    0.9032
+   ],
+   "config": {
+    "ctrl": "LQG bias-aug",
+    "qw": 1.0,
+    "rv": 5.0,
+    "smith": 5
+   }
+  },
+  "448": {
+   "mean": 0.9032,
+   "sd": 0.0,
+   "draws": 1,
+   "config": {
+    "ctrl": "LQG gated",
+    "qw": 1e-05,
+    "rv": 0.0001,
+    "smith": 5
+   },
+   "exhaustive": true
+  }
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "servo": {
+  "regime_hard": {
+   "p_bad": 0.258,
+   "median_ratio": 2.7217690191775255
+  },
+  "regime_noise": {
+   "p_bad": 0.568,
+   "median_ratio": 2.4445547879241327
+  },
+  "severe": {
+   "p_bad": 0.112,
+   "median_ratio": 1.660728425182219
+  },
+  "noise_low": {
+   "p_bad": 0.35133333333333333,
+   "median_ratio": 1.2036983032060857
+  },
+  "clean": {
+   "p_bad": 0.0,
+   "median_ratio": 1.0
+  },
+  "check": {
+   "3": {
+    "fires": 0.17133333333333334,
+    "detection": 0.4756980351602896,
+    "false_alarm": 0.06557671577434424,
+    "precision": 0.7159533073929961,
+    "base_rate": 0.2578666666666667
+   },
+   "4": {
+    "fires": 0.10493333333333334,
+    "detection": 0.3490175801447777,
+    "false_alarm": 0.02012217031979878,
+    "precision": 0.8576874205844981,
+    "base_rate": 0.2578666666666667
+   },
+   "5": {
+    "fires": 0.07026666666666667,
+    "detection": 0.2528438469493278,
+    "false_alarm": 0.006827164929931728,
+    "precision": 0.9278937381404174,
+    "base_rate": 0.2578666666666667
+   }
+  }
+ },
+ "twomass": {
+  "regime_hard": {
+   "p_bad": 0.0,
+   "median_ratio": 2.6136025036974058
+  },
+  "regime_loss": {
+   "p_bad": 0.0,
+   "median_ratio": 1.0193200632540438
+  },
+  "clean": {
+   "p_bad": 0.0,
+   "median_ratio": 1.0
+  },
+  "noise_low": {
+   "p_bad": 0.0,
+   "median_ratio": 1.0255673976609438
+  },
+  "severe": {
+   "p_bad": 0.0,
+   "median_ratio": 1.3400679340007513
+  },
+  "regime_noise": {
+   "p_bad": 0.006,
+   "median_ratio": 2.6397364677002875
+  },
+  "check": {
+   "3": {
+    "fires": 0.12433333333333334,
+    "detection": 0.1111111111111111,
+    "false_alarm": 0.12434656879101323,
+    "precision": 0.0008936550491510277,
+    "base_rate": 0.001
+   },
+   "4": {
+    "fires": 0.008555555555555556,
+    "detection": 0.0,
+    "false_alarm": 0.008564119675230786,
+    "precision": 0.0,
+    "base_rate": 0.001
+   },
+   "5": {
+    "fires": 0.0,
+    "detection": 0.0,
+    "false_alarm": 0.0,
+    "precision": 0.0,
+    "base_rate": 0.001
+   }
+  }
+ }
+}

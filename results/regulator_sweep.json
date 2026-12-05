@@ -1,0 +1,265 @@
+{
+ "plant": "servo",
+ "presets": [
+  "clean",
+  "drift_low",
+  "regime_hard"
+ ],
+ "r_values": [
+  0.01,
+  0.1,
+  1.0
+ ],
+ "baseline_r": 0.01,
+ "tune_seeds": [
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107
+ ],
+ "eval_seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19
+ ],
+ "draws_per_budget": 4000,
+ "cells": {
+  "clean|r=0.01": {
+   "by_budget": {
+    "1": 0.6758424944803119,
+    "8": 0.282296298019588,
+    "32": 0.27151636697351933,
+    "112": 0.2714742810130119,
+    "448": 0.27147406339645386
+   },
+   "exhaustive": 0.27147406339645386,
+   "best_obtainable": 0.27147406339645386,
+   "best_obtainable_config": 113,
+   "exhaustive_config": 113,
+   "exhaustive_rank_on_eval": 1,
+   "excess_over_smaller_pct": -8.016108623003617e-05,
+   "loses_to_smaller": false,
+   "saturation_default": 384.0,
+   "saturation_best": 92.0,
+   "best_obtainable_config_desc": {
+    "ctrl": "LQG+Smith",
+    "qw": 1e-06,
+    "rv": 1e-06,
+    "smith": 5
+   }
+  },
+  "clean|r=0.1": {
+   "by_budget": {
+    "1": 0.41841376066952946,
+    "8": 0.26360741566121576,
+    "32": 0.26172725135833025,
+    "112": 0.26171319498121737,
+    "448": 0.2617131769657135
+   },
+   "exhaustive": 0.2617131769657135,
+   "best_obtainable": 0.2617131769657135,
+   "best_obtainable_config": 145,
+   "exhaustive_config": 145,
+   "exhaustive_rank_on_eval": 1,
+   "excess_over_smaller_pct": -6.883682386709401e-06,
+   "loses_to_smaller": false,
+   "saturation_default": 122.0,
+   "saturation_best": 53.0,
+   "best_obtainable_config_desc": {
+    "ctrl": "LQG+Smith",
+    "qw": 0.0001,
+    "rv": 1e-06,
+    "smith": 5
+   }
+  },
+  "clean|r=1": {
+   "by_budget": {
+    "1": 0.2988557467237115,
+    "8": 0.26241292954981327,
+    "32": 0.26228230085968973,
+    "112": 0.2622793920189142,
+    "448": 0.2622793912887573
+   },
+   "exhaustive": 0.2622793912887573,
+   "best_obtainable": 0.2622793912887573,
+   "best_obtainable_config": 0,
+   "exhaustive_config": 0,
+   "exhaustive_rank_on_eval": 1,
+   "excess_over_smaller_pct": -2.783889636981926e-07,
+   "loses_to_smaller": false,
+   "saturation_default": 46.0,
+   "saturation_best": 46.0,
+   "best_obtainable_config_desc": {
+    "ctrl": "LQG",
+    "qw": 1e-06,
+    "rv": 1e-06,
+    "smith": 0
+   }
+  },
+  "drift_low|r=0.01": {
+   "by_budget": {
+    "1": 0.771594562150538,
+    "8": 0.3380720484852791,
+    "32": 0.30996706149727105,
+    "112": 0.30964623334258795,
+    "448": 0.3288800120353699
+   },
+   "exhaustive": 0.3288800120353699,
+   "best_obtainable": 0.2930853068828583,
+   "best_obtainable_config": 299,
+   "exhaustive_config": 411,
+   "exhaustive_rank_on_eval": 41,
+   "excess_over_smaller_pct": 5.848266233556753,
+   "loses_to_smaller": true,
+   "saturation_default": 383.95,
+   "saturation_best": 359.75,
+   "best_obtainable_config_desc": {
+    "ctrl": "LQG bias-aug",
+    "qw": 0.01,
+    "rv": 0.5,
+    "smith": 5
+   }
+  },
+  "drift_low|r=0.1": {
+   "by_budget": {
+    "1": 0.505858470864594,
+    "8": 0.2933041441515088,
+    "32": 0.2759176494628191,
+    "112": 0.27242331026494504,
+    "448": 0.27074551582336426
+   },
+   "exhaustive": 0.27074551582336426,
+   "best_obtainable": 0.27074551582336426,
+   "best_obtainable_config": 115,
+   "exhaustive_config": 115,
+   "exhaustive_rank_on_eval": 1,
+   "excess_over_smaller_pct": -0.6196942676884014,
+   "loses_to_smaller": false,
+   "saturation_default": 358.55,
+   "saturation_best": 279.6,
+   "best_obtainable_config_desc": {
+    "ctrl": "LQG+Smith",
+    "qw": 1e-06,
+    "rv": 0.0001,
+    "smith": 5
+   }
+  },
+  "drift_low|r=1": {
+   "by_budget": {
+    "1": 0.38872625325620175,
+    "8": 0.27142429058253764,
+    "32": 0.26980239828675984,
+    "112": 0.27024473012983796,
+    "448": 0.26785534620285034
+   },
+   "exhaustive": 0.26785534620285034,
+   "best_obtainable": 0.26680195331573486,
+   "best_obtainable_config": 298,
+   "exhaustive_config": 339,
+   "exhaustive_rank_on_eval": 50,
+   "excess_over_smaller_pct": -0.7269043203770766,
+   "loses_to_smaller": false,
+   "saturation_default": 313.25,
+   "saturation_best": 165.3,
+   "best_obtainable_config_desc": {
+    "ctrl": "LQG bias-aug",
+    "qw": 0.01,
+    "rv": 0.5,
+    "smith": 0
+   }
+  },
+  "regime_hard|r=0.01": {
+   "by_budget": {
+    "1": 1.1904304991364478,
+    "8": 0.5391079501584172,
+    "32": 0.5885003940090537,
+    "112": 0.793211096867919,
+    "448": 0.9032248258590698
+   },
+   "exhaustive": 0.9032248258590698,
+   "best_obtainable": 0.388674795627594,
+   "best_obtainable_config": 245,
+   "exhaustive_config": 355,
+   "exhaustive_rank_on_eval": 261,
+   "excess_over_smaller_pct": 40.31298357574882,
+   "loses_to_smaller": true,
+   "saturation_default": 385.65,
+   "saturation_best": 296.3,
+   "best_obtainable_config_desc": {
+    "ctrl": "LQG bias-aug",
+    "qw": 1e-05,
+    "rv": 0.001,
+    "smith": 5
+   }
+  },
+  "regime_hard|r=0.1": {
+   "by_budget": {
+    "1": 0.8843159021362662,
+    "8": 0.4279612664282322,
+    "32": 0.3833946858420968,
+    "112": 0.3740251826792955,
+    "448": 0.37283724546432495
+   },
+   "exhaustive": 0.37283724546432495,
+   "best_obtainable": 0.3386942446231842,
+   "best_obtainable_config": 245,
+   "exhaustive_config": 203,
+   "exhaustive_rank_on_eval": 33,
+   "excess_over_smaller_pct": -0.3186208538503531,
+   "loses_to_smaller": false,
+   "saturation_default": 316.05,
+   "saturation_best": 251.85,
+   "best_obtainable_config_desc": {
+    "ctrl": "LQG bias-aug",
+    "qw": 1e-05,
+    "rv": 0.001,
+    "smith": 5
+   }
+  },
+  "regime_hard|r=1": {
+   "by_budget": {
+    "1": 0.6461531607657671,
+    "8": 0.3478196051642299,
+    "32": 0.33442427361756566,
+    "112": 0.33894149866700174,
+    "448": 0.3492462933063507
+   },
+   "exhaustive": 0.3492462933063507,
+   "best_obtainable": 0.30262529850006104,
+   "best_obtainable_config": 229,
+   "exhaustive_config": 203,
+   "exhaustive_rank_on_eval": 95,
+   "excess_over_smaller_pct": 4.244002004563444,
+   "loses_to_smaller": true,
+   "saturation_default": 256.85,
+   "saturation_best": 142.3,
+   "best_obtainable_config_desc": {
+    "ctrl": "LQG bias-aug",
+    "qw": 1e-06,
+    "rv": 0.001,
+    "smith": 5
+   }
+  }
+ }
+}

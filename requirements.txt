@@ -1,0 +1,11 @@
+# Analysis and table generation need only these three.
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+
+# Needed only to retrain the learned controllers (train_rl.py, train_rl2.py).
+# Every table and figure in the paper regenerates without them, from the
+# cached scores in results/.
+gymnasium>=0.29
+stable-baselines3>=2.0
+sb3-contrib>=2.0

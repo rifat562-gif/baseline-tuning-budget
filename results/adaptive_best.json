@@ -1,0 +1,126 @@
+{
+ "servo": {
+  "drift_high": {
+   "adaptive": {
+    "config": {
+     "qw": 0.001,
+     "window": 200,
+     "smith": 5
+    },
+    "tune_ise": 0.6879,
+    "eval_ise": 0.8087
+   },
+   "imm": {
+    "config": {
+     "qw": 0.001,
+     "stay": 0.99,
+     "smith": 5
+    },
+    "tune_ise": 0.5438,
+    "eval_ise": 0.6542
+   }
+  },
+  "regime_hard": {
+   "adaptive": {
+    "config": {
+     "qw": 0.001,
+     "window": 20,
+     "smith": 5
+    },
+    "tune_ise": 0.3433,
+    "eval_ise": 0.3953
+   },
+   "imm": {
+    "config": {
+     "qw": 0.01,
+     "stay": 0.9,
+     "smith": 5
+    },
+    "tune_ise": 0.3548,
+    "eval_ise": 0.4106
+   }
+  },
+  "severe": {
+   "adaptive": {
+    "config": {
+     "qw": 0.001,
+     "window": 50,
+     "smith": 5
+    },
+    "tune_ise": 0.4645,
+    "eval_ise": 0.4708
+   },
+   "imm": {
+    "config": {
+     "qw": 0.001,
+     "stay": 0.9,
+     "smith": 5
+    },
+    "tune_ise": 0.4684,
+    "eval_ise": 0.4878
+   }
+  }
+ },
+ "twomass": {
+  "drift_high": {
+   "adaptive": {
+    "config": {
+     "qw": 0.001,
+     "window": 50,
+     "smith": 0
+    },
+    "tune_ise": 1.4236,
+    "eval_ise": 1.5072
+   },
+   "imm": {
+    "config": {
+     "qw": 1e-05,
+     "stay": 0.9,
+     "smith": 5
+    },
+    "tune_ise": 1.0504,
+    "eval_ise": 1.0531
+   }
+  },
+  "regime_hard": {
+   "adaptive": {
+    "config": {
+     "qw": 0.0001,
+     "window": 20,
+     "smith": 5
+    },
+    "tune_ise": 0.572,
+    "eval_ise": 0.6547
+   },
+   "imm": {
+    "config": {
+     "qw": 0.0001,
+     "stay": 0.95,
+     "smith": 5
+    },
+    "tune_ise": 0.6014,
+    "eval_ise": 0.646
+   }
+  },
+  "severe": {
+   "adaptive": {
+    "config": {
+     "qw": 0.0001,
+     "window": 20,
+     "smith": 5
+    },
+    "tune_ise": 1.0035,
+    "eval_ise": 1.3222
+   },
+   "imm": {
+    "config": {
+     "qw": 0.0001,
+     "stay": 0.99,
+     "smith": 5
+    },
+    "tune_ise": 0.8271,
+    "eval_ise": 0.7914
+   }
+  }
+ }
+}
